@@ -1,3 +1,5 @@
+# 이곳으로 오는 주소 ⇨ http://bit.ly/git-stree
+
 # 설치해주세요.
 - git : https://git-scm.com/
 - sourcetree : https://www.sourcetreeapp.com/
