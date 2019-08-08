@@ -14,3 +14,6 @@
 
 # 혼자 공부하는 법 
 - https://opentutorials.org/module/3733
+
+# 손깃
+- https://www.dropbox.com/sh/39x2r9ka2ejp6sn/AACD0JLH6s6dHgKA0ctfJkeFa?dl=0
